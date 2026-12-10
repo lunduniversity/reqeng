@@ -7,9 +7,7 @@
 \definecolor{BG}{rgb}{0.91, 0.85, 0.98}%{gray}{0.88}
 \setbeamercolor{background canvas}{bg=BG}
 
-%\title[Föreläsning, EDAA45 pgk, Björn Regnell, senast uppdaterad: \today]{Vecka \vecka. \veckotema}
-%\subtitle{Programmering, grundkurs}
-\title{God digitalisering? \\ {\fontsize{10}{12}\selectfont Kravhantering \& öppenkällkod för en bättre värld}}
+\title{\fontsize{18}{12}\selectfont{}God digitalisering? \\ \vspace{1em}{\fontsize{12}{12}\selectfont Kravhantering,  öppen källkod \& agentisk programvaruutveckling för en bättre värld}}
 \author{Björn Regnell}
 \institute{Professor i programvarusystem\\Datavetenskap, LTH, Lunds universitet}
 %\date{EDAA45, Lp1-2, HT \CurrentYear}
@@ -36,7 +34,8 @@
   \item Mekanisering \hfill 500 år sedan
   \item Elektrifiering \hfill 250 år sedan
   \item Datorisering \hfill 50 år sedan
-  \item Digitalisering \hfill 25 år sedan
+  \item Digitalisering \hfill 25 år sedan \pause
+  \item Agentisering \hfill 1 år sedan
   % \hfill
   % \begin{itemize}
   %   \item[] -- hela samhällets omvandlas från analogt till digitalt
@@ -55,7 +54,7 @@
 
 \Img{-2.1cm}{1.05}{img/eniac}
 \Img{-1.5cm}{1.1}{img/servers}
-\Img{-1.2cm}{1.07}{img/ar}
+%\Img{-1.2cm}{1.07}{img/ar}
 \Img{-1.2cm}{1.07}{img/zuck}
 
 
@@ -71,16 +70,30 @@
 { \vspace*{0.5em}\hspace*{0.8cm}\centering $\circlearrowright$ kontinuerlig leverans }
 \end{Slide}
 
+\begin{Slide}{\fontsize{18}{10}\selectfont Från modell till autonom agens}
+  \vspace*{0.5cm}\hspace*{0.5cm}\includegraphics[width=0.75\textwidth]{img/agent}
+\end{Slide}
+
+
+\begin{Slide}{\fontsize{18}{10}\selectfont En agentbaserad systemutvecklingsprocess}
+  \vspace*{0.5cm}\hspace*{-0.75cm}\includegraphics[width=1.17\textwidth]{img/AI-dev}
+\end{Slide}
+
+
+
+% \begin{Slide}{\fontsize{18}{10}\selectfont Kravhantering i en agentbaserad systemutvecklingsprocess}
+%   \vspace*{0.5cm}\hspace*{-0.75cm}\includegraphics[width=1.17\textwidth]{img/AI-dev2}
+% \end{Slide}
 
 
 \begin{Slide}{\fontsize{20}{12}\selectfont Kravhantering =\\kollektivt kunskapsbyggande}
 \begin{itemize}
-\item Det räcker inte att kunna koda... 
+\item Det räcker inte att kunna koda och ge instruktioner (krav+design) till agenter... 
 \pause
 \item Vi måste också tänka ut \Emph{vad} vi vill koda och avgöra om det är \Alert{rimligt} och \Alert{bra} att koda det vi vill!
 \pause 
 \item Vi skapar kunskap om framtidens system medan vi bygger dem.
-\item Många kompetenser behövs: vi bygger vidare på varandras kunskaper.
+\item Många kompetenser behövs: vi bygger vidare på människors och agenters kunskap i en agentisk utvecklingsloop.
 \end{itemize}
 \end{Slide}
 
@@ -101,6 +114,9 @@ Kravhanteringens \Emph{sammanvävda} \textbf{grunduppgifter} pågår \Alert{stä
 % När år vi färdiga?
 %\end{itemize}
 \end{Slide}
+
+
+
 
 \begin{Slide}{Vad behöver vi kunskap om?}
 Kravhanteringens \Emph{sammanvävda} \textbf{kunskapsområden} utvecklas \Alert{ständigt}: \\~
@@ -272,12 +288,10 @@ Det finns lång, intressant historia:
 }
 \end{Slide}
 
-\begin{Slide}{OSS förändrar planeten}
-\hspace*{-0.2cm}\includegraphics[width=0.9\textwidth]{img/oss}
-
-{\noindent\tiny Battery Open Source Software Index (BOSS), 2017 \\\href{https://en.wikipedia.org/wiki/Open_source}{https://en.wikipedia.org/wiki/Open\_source}\\\href{https://en.wikipedia.org/wiki/GitHub}{Microsoft köper GitHub för 70 miljarder SEK 2018}} 
-
-\end{Slide}
+% \begin{Slide}{OSS förändrar planeten}
+% \hspace*{-0.2cm}\includegraphics[width=0.9\textwidth]{img/oss}
+% {\noindent\tiny Battery Open Source Software Index (BOSS), 2017 \\\href{https://en.wikipedia.org/wiki/Open_source}{https://en.wikipedia.org/wiki/Open\_source}\\\href{https://en.wikipedia.org/wiki/GitHub}{Microsoft köper GitHub för 70 miljarder SEK 2018}} 
+% \end{Slide}
 
 \begin{Slide}{OSS \& samhällsutvecklingen}
 \begin{itemize}
@@ -290,11 +304,30 @@ Det finns lång, intressant historia:
 \end{itemize}
 \end{Slide}
 
+
+\begin{Slide}{Öppna språkmodeller}
+\begin{itemize}
+  \item öppen träningsdata
+  \item öppna modellparametrar
+  \item öppen källkod för 
+  \begin{itemize}
+    \item träning (skapande av modell)
+    \item inferens (användande av modell)
+    \item agent (självständig agens genom verktyg)
+    \item agentrigg (\emph{eng. harness}, kontroll, målstyrning)
+    \begin{itemize}
+      \item Exempel: opencode.ai, pi.dev
+    \end{itemize}
+  \end{itemize}
+\end{itemize}  
+\end{Slide}
+
+
 \begin{Slide}{Hur välja OSS?}
 \begin{itemize}
 \item Koden
 \begin{itemize}
-\item api-kvalitet 
+\item kvalitet 
 \item dokumentation
 \item mognad
 \item aktivitet
@@ -323,20 +356,18 @@ Det finns lång, intressant historia:
 \end{Slide}
 
 
-\begin{Slide}{Utveckla en företagsstrategi för att bidra till öppen källkod}
-\begin{itemize}\small
-  \item[] ''\textbf{What to share, when, and where:}\\balancing the objectives and complexities of open source software contributions''
-  \item[] \emph{Linåker, J. \& Regnell, B.} 
-  \item[] \emph{\tiny Empirical Software Engineering, (2020) 25:3799-3840} 
-  \item[] {\tiny \url{https://doi.org/10.1007/s10664-020-09855-2}}
-\end{itemize}  
-\end{Slide}
 
-\Img{-0.65cm}{0.65}{img/oss-strategy}
 
-\begin{Slide}{Kravhantering och kodgenerering med AI}
-  \vspace*{0.5cm}\hspace*{-0.75cm}\includegraphics[width=1.17\textwidth]{img/AI-dev}
-\end{Slide}
+% \begin{Slide}{Utveckla en företagsstrategi för att bidra till öppen källkod}
+% \begin{itemize}\small
+%   \item[] ''\textbf{What to share, when, and where:}\\balancing the objectives and complexities of open source software contributions''
+%   \item[] \emph{Linåker, J. \& Regnell, B.} 
+%   \item[] \emph{\tiny Empirical Software Engineering, (2020) 25:3799-3840} 
+%   \item[] {\tiny \url{https://doi.org/10.1007/s10664-020-09855-2}}
+% \end{itemize}  
+% \end{Slide}
+
+% \Img{-0.65cm}{0.65}{img/oss-strategy}
 
 % \begin{frame}[fragile]{Development with AI support}
 % \vfill{}
